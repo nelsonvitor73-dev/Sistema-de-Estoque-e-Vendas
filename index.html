@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title> Loja virtual </title>
+		<!--ligar o css-->
+		<link rel="stylesheet" href="css/style.css"> <!--Chamada do codigo css-->
+
+
+
+	</head>
+	<body>
+<header>
+	<nav class="nav-bar">
+		<div class="logo">
+			<!--<img src="imagem/icon.jpg" alt="logo">-->
+			<h2>SoRoupa</h2>
+		</div>
+		<div class="nav-list">
+		<ul>
+			<li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+			<li class="nav-item"><a href="quem_somos.html" class="nav-link">Quem Somos</a></li>
+			<li class="nav-item"><a href="galeria.html" class="nav-link">Galeria</a></li>
+			<li class="nav-item"><a href="colecao.html" class="nav-link">Coleção</a></li>
+			 		<li class="nav-item"><a href="contacto.html" class="nav-link">Contacto</a></li>
+     	</ul>
+		
+		</div>
+		<div class="login-button">
+			<button><a href="#">Cadastrar-se</a></button>
+		</div>
+		<div class=""></div>
+
+    <div class="mobile-menu-icon">
+		<button onclick="menuShow()"><img class="icon" src="imagem/icon.png" alt=""></button>
+	
+	</div>
+	</nav>
+<div class="mobile-menu">
+<ul>
+            <li class="nav-item"><a href="#" class="nav-link">Inicio</a></li>
+			<li class="nav-item"><a href="#" class="nav-link">Quem Somos</a></li>
+			<li class="nav-item"><a href="#" class="nav-link">Galeria</a></li>
+			<li class="nav-item"><a href="#" class="nav-link">Coleção</a></li>
+     		<li class="nav-item"><a href="#" class="nav-link">Contacto</a></li>
+</ul>
+<div class="login-button">
+			<button><a href="#">Cadastrar-se</a></button>
+		</div>
+</div>
+</header>
+				<!--imagem de transição, ou seja SLIDER-->
+
+									<div class="slider">
+				              <ul>
+				                <li><img src="imagem/pag1.jpg"></li>
+				                <li><img src="imagem/pag2.jpg"></li>
+				                <li><img src="imagem/pag3.jpg"></li>
+				              </ul>
+				          </div>
+
+
+<!-- Barra de Procura-->
+ 
+<div class="barra-busca">
+<div class="search-bar">
+	<input type="text" placeholder="Buscar Prompts" id="searchInput" onkeyup="filterPrompts()">
+		
+	<!--<select id="categorySelect" class="select-category" onchange="filterPrompts()">
+			<option value="Todos">Todos</option>
+		  <option value=" GPT4">Sapato</option>
+		  <option value="GPT4 Vision">GPT4 Vision</option>
+		  <option value="Categorias3">Gemini</option>
+   </select> -->
+</div>
+</div>
+
+
+
+<div class="content"> <!--classe geral CONTENT CERTO REPOR DEPOIS DA EXPERIENCIA-->
+  
+  <!-- inicio dos produtos-->
+  <div class="prompt">
+	  	<div class="label">Tenis</div>
+	  	<div class="prompt-image">
+	  		<img src="imagem/sapm.jpg"alt="Descrição de Imagem"/>
+	  	</div>
+
+	  	<div class="prompt-info">
+	  		<h3>Nome do produto</h3>
+	  		<p>30.000,00 kz</p>
+	  	</div>
+	  	
+	  	<div class="prompt-description">
+	  		<p>descrição do produto</p>
+	  	</div>
+       <a class="subscribe-button" href="#">Carrinho</a>
+  </div>
+
+ <!-- produtos 2-->
+  <div class="prompt">
+	  	<div class="label">Sapato</div>
+	  	<div class="prompt-image">
+	  		<img src="imagem/sapm.jpg"alt="Descrição de Imagem"/>
+	  	</div>
+
+	  	<div class="prompt-info">
+	  		<h3>Nome do produto</h3>
+	  		<p>30.000,00 kz</p>
+	  	</div>
+	  	
+	  	<div class="prompt-description">
+	  		<p>descrição do produto</p>
+	  	</div>
+       <a class="subscribe-button" href="#">Carrinho</a>
+  </div>
+
+    <!-- produtos 3-->
+  <div class="prompt">
+	  	<div class="label">Sapato</div>
+	  	<div class="prompt-image">
+	  		<img src="imagem/sapm.jpg"alt="Descrição de Imagem"/>
+	  	</div>
+
+	  	<div class="prompt-info">
+	  		<h3>Nome do produto</h3>
+	  		<p>30.000,00 kz</p>
+	  	</div>
+	  	
+	  	<div class="prompt-description">
+	  		<p>descrição do produto</p>
+	  	</div>
+       <a class="subscribe-button" href="#">Carrinho</a>
+  </div>
+
+<!-- produtos 4-->
+  <div class="prompt">
+	  	<div class="label">Sapato</div>
+	  	<div class="prompt-image">
+	  		<img src="imagem/sapm.jpg"alt="Descrição de Imagem"/>
+	  	</div>
+
+	  	<div class="prompt-info">
+	  		<h3>Nome do produto</h3>
+	  		<p>30.000,00 kz</p>
+	  	</div>
+	  	
+	  	<div class="prompt-description">
+	  		<p>descrição do produto</p>
+	  	</div>
+       <a class="subscribe-button" href="#">Carrinho</a>
+  </div> <!-- Fim dos produtos 4-->
+
+
+<!-- produtos 5-->
+  <div class="prompt">
+	  	<div class="label">Sapato</div>
+	  	<div class="prompt-image">
+	  		<img src="imagem/sapm.jpg"alt="Descrição de Imagem"/>
+	  	</div>
+
+	  	<div class="prompt-info">
+	  		<h3>Nome do produto</h3>
+	  		<p>30.000,00 kz</p>
+	  	</div>
+	  	
+	  	<div class="prompt-description">
+	  		<p>descrição do produto</p>
+	  	</div>
+       <a class="subscribe-button" href="#">Carrinho</a>
+  </div> <!-- Fim dos produtos 5 -->
+
+
+
+<!-- produtos 6-->
+  <div class="prompt">
+	  	<div class="label">Sapato</div>
+	  	<div class="prompt-image">
+	  		<img src="imagem/sapm.jpg"alt="Descrição de Imagem"/>
+	  	</div>
+
+	  	<div class="prompt-info">
+	  		<h3>Nome do produto</h3>
+	  		<p>30.000,00 kz</p>
+	  	</div>
+	  	
+	  	<div class="prompt-description">
+	  		<p>descrição do produto</p>
+	  	</div>
+       <a class="subscribe-button" href="#">Carrinho</a>
+  </div> <!-- Fim dos produtos 6-->
+
+
+
+
+
+
+
+
+
+
+</div> <!-- div do contente-->
+
+
+
+
+<br><br><br><br><br><br><br><br><br>
+	
+<h3>Aqui esta reservado para as formas de pagamento, irei copiar no site do decentprive feito pelo Engenheiro ivan</h3>
+	<br><br>
+
+	<!--footer reaproveitado para os contactos e localização da empresa-->
+  <div class="footer">
+ 	
+    	<div class="footer-wraper">
+			<div><h3>Fale Connosco</h3><br>
+  	<p>Rua de Benguela</p>
+	<p>924xxxxxx</p>
+	<p>soroupa@gmail.com</p>
+</div>
+<br>
+<div>
+	<h3>Menu</h3><br>
+  	<p>Inicio</p>
+	<p>Quem Somos</p>	
+	<p>Galeria</p>
+
+</div>
+<br>
+<div>
+ <h3> Nossos Redes Sociais</h3><br>
+ <p>facebook</p>
+ <p>whatsapp</p>
+</div>
+  	
+  	<!--<div class="logo-title"> <a href=""><h3> SoRoupa</h3>   </div>-->
+</div>
+  </div>
+<!-- FIM footer reaproveitado para os contactos e localização da empresa-->
+
+<hr class="minha-linha"> <!--codgo para trasar uma linha horizontal-->
+
+<!--Rodapé-->
+ <div class="footer">
+ 	
+    	<div class="footer-wraper">
+  	<p>@2026 - Nelson Vitorino, Todos direitos reservados</p>
+	<br>
+  	 <p> SOROUPA</p>
+  	<!--<div class="logo-title"> <a href=""><h3> SoRoupa</h3>   </div>-->
+</div>
+  </div>
+
+
+ 
+
+
+<script src="js/script.js"></script>
+</body>
+</html>
